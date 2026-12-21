@@ -94,4 +94,3 @@
 
 - قناة تلغرام: https://t.me/ZakaIstanaiArabic
 
-- مجموعة النقاش على تلغرام: https://t.me/AskAIarabic
